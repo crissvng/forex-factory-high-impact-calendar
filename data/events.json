@@ -670,9 +670,9 @@
     "country": "CHF",
     "title": "CPI m/m",
     "start": "2026-12-02T07:30:00+00:00",
-    "forecast": "-0.3%",
+    "forecast": "-0.2%",
     "previous": "0.2%",
-    "stamp": "20261129T141122Z"
+    "stamp": "20261201T234727Z"
   },
   "7cb4c257b0160e28bff0@usd-high-impact": {
     "uid": "7cb4c257b0160e28bff0@usd-high-impact",
@@ -688,9 +688,9 @@
     "country": "CAD",
     "title": "Employment Change",
     "start": "2026-12-04T13:30:00+00:00",
-    "forecast": "20.3K",
+    "forecast": "19.2K",
     "previous": "-4.7K",
-    "stamp": "20261129T141122Z"
+    "stamp": "20261201T234727Z"
   },
   "9a22578dd616961492cf@usd-high-impact": {
     "uid": "9a22578dd616961492cf@usd-high-impact",
