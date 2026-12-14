@@ -1,40 +1,4 @@
 {
-  "d2a38630de0b6846de43@usd-high-impact": {
-    "uid": "d2a38630de0b6846de43@usd-high-impact",
-    "country": "JPY",
-    "title": "BOJ Outlook Report",
-    "start": "2026-10-30T03:02:00+00:00",
-    "forecast": "",
-    "previous": "",
-    "stamp": "20261030T112159Z"
-  },
-  "523d376b7f5880a6ec66@usd-high-impact": {
-    "uid": "523d376b7f5880a6ec66@usd-high-impact",
-    "country": "JPY",
-    "title": "BOJ Policy Rate",
-    "start": "2026-10-30T03:02:00+00:00",
-    "forecast": "<1.25%",
-    "previous": "<1.25%",
-    "stamp": "20261030T112159Z"
-  },
-  "366ad12b279da750c1cf@usd-high-impact": {
-    "uid": "366ad12b279da750c1cf@usd-high-impact",
-    "country": "JPY",
-    "title": "Monetary Policy Statement",
-    "start": "2026-10-30T03:02:00+00:00",
-    "forecast": "",
-    "previous": "",
-    "stamp": "20261030T112159Z"
-  },
-  "0c68d386643b00fefe1d@usd-high-impact": {
-    "uid": "0c68d386643b00fefe1d@usd-high-impact",
-    "country": "JPY",
-    "title": "BOJ Press Conference",
-    "start": "2026-10-30T06:30:00+00:00",
-    "forecast": "",
-    "previous": "",
-    "stamp": "20261030T112159Z"
-  },
   "006d7a413a5e20c08fb6@usd-high-impact": {
     "uid": "006d7a413a5e20c08fb6@usd-high-impact",
     "country": "AUD",
