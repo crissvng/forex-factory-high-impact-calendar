@@ -1,40 +1,4 @@
 {
-  "006d7a413a5e20c08fb6@usd-high-impact": {
-    "uid": "006d7a413a5e20c08fb6@usd-high-impact",
-    "country": "AUD",
-    "title": "Cash Rate",
-    "start": "2026-11-03T03:30:00+00:00",
-    "forecast": "4.85%",
-    "previous": "4.60%",
-    "stamp": "20261101T114840Z"
-  },
-  "749256efbe26275bf88f@usd-high-impact": {
-    "uid": "749256efbe26275bf88f@usd-high-impact",
-    "country": "AUD",
-    "title": "RBA Monetary Policy Statement",
-    "start": "2026-11-03T03:30:00+00:00",
-    "forecast": "",
-    "previous": "",
-    "stamp": "20261101T114840Z"
-  },
-  "e5617bd829baa831c385@usd-high-impact": {
-    "uid": "e5617bd829baa831c385@usd-high-impact",
-    "country": "AUD",
-    "title": "RBA Rate Statement",
-    "start": "2026-11-03T03:30:00+00:00",
-    "forecast": "",
-    "previous": "",
-    "stamp": "20261101T114840Z"
-  },
-  "334adcd44d448ff1b84b@usd-high-impact": {
-    "uid": "334adcd44d448ff1b84b@usd-high-impact",
-    "country": "AUD",
-    "title": "RBA Press Conference",
-    "start": "2026-11-03T04:30:00+00:00",
-    "forecast": "",
-    "previous": "",
-    "stamp": "20261101T114840Z"
-  },
   "777aa50ad3e8588d6f8d@usd-high-impact": {
     "uid": "777aa50ad3e8588d6f8d@usd-high-impact",
     "country": "USD",
@@ -836,23 +800,23 @@
     "previous": "",
     "stamp": "20261213T195238Z"
   },
-  "4673e98d901f5456f39a@usd-high-impact": {
-    "uid": "4673e98d901f5456f39a@usd-high-impact",
+  "028b621d31a5e5c1d649@usd-high-impact": {
+    "uid": "028b621d31a5e5c1d649@usd-high-impact",
     "country": "JPY",
     "title": "BOJ Policy Rate",
-    "start": "2026-12-18T03:30:00+00:00",
+    "start": "2026-12-18T02:53:00+00:00",
     "forecast": "<1.50%",
     "previous": "<1.25%",
-    "stamp": "20261213T195238Z"
+    "stamp": "20261218T111501Z"
   },
-  "594f73e1e06e73e891b2@usd-high-impact": {
-    "uid": "594f73e1e06e73e891b2@usd-high-impact",
+  "ac1c98ecf1d586460590@usd-high-impact": {
+    "uid": "ac1c98ecf1d586460590@usd-high-impact",
     "country": "JPY",
     "title": "Monetary Policy Statement",
-    "start": "2026-12-18T03:30:00+00:00",
+    "start": "2026-12-18T02:53:00+00:00",
     "forecast": "",
     "previous": "",
-    "stamp": "20261213T195238Z"
+    "stamp": "20261218T111501Z"
   },
   "be274900233bc9d963c8@usd-high-impact": {
     "uid": "be274900233bc9d963c8@usd-high-impact",
