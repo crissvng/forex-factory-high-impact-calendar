@@ -1,49 +1,4 @@
 {
-  "50d86f1beafc812d6346@usd-high-impact": {
-    "uid": "50d86f1beafc812d6346@usd-high-impact",
-    "country": "GBP",
-    "title": "BOE Monetary Policy Report",
-    "start": "2026-11-05T12:00:00+00:00",
-    "forecast": "",
-    "previous": "",
-    "stamp": "20261101T114840Z"
-  },
-  "04d63241a928c7d9e4c7@usd-high-impact": {
-    "uid": "04d63241a928c7d9e4c7@usd-high-impact",
-    "country": "GBP",
-    "title": "MPC Official Bank Rate Votes",
-    "start": "2026-11-05T12:00:00+00:00",
-    "forecast": "7-0-2",
-    "previous": "3-0-6",
-    "stamp": "20261101T114840Z"
-  },
-  "b50da690ffdd007864d4@usd-high-impact": {
-    "uid": "b50da690ffdd007864d4@usd-high-impact",
-    "country": "GBP",
-    "title": "Monetary Policy Summary",
-    "start": "2026-11-05T12:00:00+00:00",
-    "forecast": "",
-    "previous": "",
-    "stamp": "20261101T114840Z"
-  },
-  "65420c3ca3dc40c2effd@usd-high-impact": {
-    "uid": "65420c3ca3dc40c2effd@usd-high-impact",
-    "country": "GBP",
-    "title": "Official Bank Rate",
-    "start": "2026-11-05T12:00:00+00:00",
-    "forecast": "4.00%",
-    "previous": "3.75%",
-    "stamp": "20261101T114840Z"
-  },
-  "3899fe0930089722c941@usd-high-impact": {
-    "uid": "3899fe0930089722c941@usd-high-impact",
-    "country": "GBP",
-    "title": "BOE Gov Bailey Speaks",
-    "start": "2026-11-05T12:30:00+00:00",
-    "forecast": "",
-    "previous": "",
-    "stamp": "20261101T114840Z"
-  },
   "4f53e4261da7008dc2ce@usd-high-impact": {
     "uid": "4f53e4261da7008dc2ce@usd-high-impact",
     "country": "USD",
