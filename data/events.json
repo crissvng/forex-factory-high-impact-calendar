@@ -1,13 +1,4 @@
 {
-  "577c08fcdef7ffdebf87@usd-high-impact": {
-    "uid": "577c08fcdef7ffdebf87@usd-high-impact",
-    "country": "GBP",
-    "title": "GDP m/m",
-    "start": "2026-11-12T07:00:00+00:00",
-    "forecast": "0.0%",
-    "previous": "0.1%",
-    "stamp": "20261108T115446Z"
-  },
   "0739cac24ee483ef3584@usd-high-impact": {
     "uid": "0739cac24ee483ef3584@usd-high-impact",
     "country": "USD",
@@ -709,5 +700,14 @@
     "forecast": "",
     "previous": "",
     "stamp": "20261224T122243Z"
+  },
+  "c99b0f9315c492ff5e75@usd-high-impact": {
+    "uid": "c99b0f9315c492ff5e75@usd-high-impact",
+    "country": "USD",
+    "title": "FOMC Meeting Minutes",
+    "start": "2026-12-30T19:00:00+00:00",
+    "forecast": "",
+    "previous": "",
+    "stamp": "20261227T114446Z"
   }
 }
